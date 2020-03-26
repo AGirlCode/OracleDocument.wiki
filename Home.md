@@ -1,0 +1,2 @@
+Check version Oracle: 
+SELECT * FROM PRODUCT_COMPONENT_VERSION;
