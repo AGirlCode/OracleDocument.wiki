@@ -4,5 +4,35 @@
  - B2: grant create session schema_name;
  - B3: grant create session to schema_name; 
 
+Gán quyền cho user
+```sql
+grant create procedure to noti with admin option
+
+grant create any procedure to noti with admin option
+
+grant alter any procedure to noti with admin option
+
+grant drop any procedure to noti with admin option
+
+grant execute any procedure to noti with admin option 
+
+grant grant any object privileges to noti
+ 
+grant grant any privileges to noti
+
+grant create any table to noti with admin option
+
+grant alter any table to noti with admin option
+
+grant drop any table to noti with admin option
+
+grant select any table to noti with admin option
+
+grant update any table to noti with admin option
+
+grant insert any table to noti with admin option
+
+grant delete any table to noti with admin option
 
 grant grant any object privileges to noti with admin option
+```
