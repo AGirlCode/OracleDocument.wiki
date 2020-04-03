@@ -45,5 +45,8 @@ grant drop tablespace to phucvmtest with admin option
 
 grant create tablespace to phucvmtest with admin option
 
-
+```
+kiểm tra schema có những quyền nào
+```sql
+ select * from session_privs
 ```
