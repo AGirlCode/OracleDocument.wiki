@@ -34,4 +34,16 @@ grant insert any table to noti with admin option
 grant delete any table to noti with admin option
 
 grant grant any object privileges to noti with admin option
+
+grant grant any object privileges to phucvmtest with admin option
+
+grant create tablespace to phucvmtest with admin option
+
+grant alter tablespace to phucvmtest with admin option
+
+grant drop tablespace to phucvmtest with admin option
+
+grant create tablespace to phucvmtest with admin option
+
+
 ```
