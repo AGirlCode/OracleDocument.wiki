@@ -1,8 +1,7 @@
 # 1. Tạo schema
 
  - B1: create user schema_name identified by schema_password
- - B2: grant create session schema_name;
- - B3: grant create session to schema_name; 
+ - B2: grant create session to schema_name; 
 
 Gán quyền cho user
 ```sql
