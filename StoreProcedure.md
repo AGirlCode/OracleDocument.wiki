@@ -7,7 +7,7 @@ BEGIN
 ... 
 END;
 ```
-Sử dụng phân trang trong lấy dữ liệu
+### 2. Sử dụng phân trang trong lấy dữ liệu
 ```sql
 OPEN p_out FOR
         SELECT *
@@ -32,8 +32,7 @@ OPEN p_out FOR
                                areadstatus,
                                adata
                           FROM tnoti_notisent noti
-                         WHERE noti.aclientcode = UPPER (p_clientcode))
-                       datatable)
+                         WHERE noti.aclientcode = UPPER (p_clientcode)) datatable)
          WHERE     rnum >= p_pageindex * p_pagesize + 1
                AND rnum <= (p_pageindex + 1) * p_pagesize;
 
