@@ -2,8 +2,11 @@
 
  - B1: create user schema_name identified by schema_password
  - B2: grant create session to schema_name; 
-
-Gán quyền cho user
+ - B3:  Cấp vùng nhớ cho Schema: 
+```sql
+ALTER USER PHUCVMTEST quota 100M on users
+```
+ - B4: Gán quyền cho user
 ```sql
 grant create procedure to noti with admin option
 
@@ -46,7 +49,7 @@ grant drop tablespace to phucvmtest with admin option
 grant create tablespace to phucvmtest with admin option
 
 ```
-kiểm tra schema có những quyền nào
+- B5: kiểm tra schema có những quyền nào
 ```sql
  select * from session_privs
 ```
