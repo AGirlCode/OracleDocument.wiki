@@ -1,5 +1,19 @@
 ## Create table
 
+- Đổi tên bảng: 
+```sql
+rename employee to emp
+```
+
+```sql
+
+```
+
+```sql
+
+```
+
+
 ## Create DataType
 ```sql
 --
@@ -16,3 +30,10 @@ SELECT u.USERNAME, u.LOCATION.HNO, u.LOCATION.STREET, u.LOCATION.CITY FROM useri
 
 ```
 ## Create Nested Table
+
+
+Link tham khảo: 
+
+1. [User-Defined Datatypes Object Type Part-1 | by Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=raFeO58E9eg)
+2. [User-Defined Types in PL/SQLCollections: Nested Table | Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=H5u1Kk5-QWI)
+3. [Collections in Oracle Associative Array | by Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=qIohvW82WN8)
