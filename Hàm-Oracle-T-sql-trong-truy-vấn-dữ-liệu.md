@@ -15,6 +15,8 @@ select round(12.55555, 3) from dual
 ```
 - Chuyển cột ```sql acontent_en``` sang kiểu dữ liệu ```SQL CLOB```
 ```sql
+alter table tnoti_notisent add (tempdetails varchar2(4000));
+
 UPDATE tnoti_notisending
    SET tempdetails = acontent_en;
 
