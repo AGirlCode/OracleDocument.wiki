@@ -57,4 +57,6 @@ grant create tablespace to phucvmtest with admin option
 - B6: Gán quyền thực thi sp cho schema khác
 ```sql
 grant execute on  spnoti_notisending_insert to rpt 
+
+grant select on tnoti_notisending to rpt
 ```
