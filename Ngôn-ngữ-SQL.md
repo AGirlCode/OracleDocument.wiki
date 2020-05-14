@@ -43,6 +43,16 @@ CREATE SEQUENCE schema_name.sequence_name
 [CACHE cache_size | NOCACHE]
 [ORDER | NOORDER];
 ```
+Ví dụ
+```sql
+CREATE SEQUENCE id_seq
+    INCREMENT BY 10
+    START WITH 10
+    MINVALUE 10
+    MAXVALUE 100
+    CYCLE
+    CACHE 2;
+```
 Link tham khảo: 
 
 1. [User-Defined Datatypes Object Type Part-1 | by Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=raFeO58E9eg)
