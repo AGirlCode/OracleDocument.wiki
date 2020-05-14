@@ -13,9 +13,25 @@ select count(1) from table_name.
 ```sql
 select round(12.55555, 3) from dual  
 ```
-
+Chuyển cột A sang kiểu dữ liệu ```SQL CLOB```
 ```sql
+UPDATE tnoti_notisending
+   SET tempdetails = acontent_en;
 
+UPDATE tnoti_notisending
+   SET acontent_en = NULL;                                                   
+
+ALTER TABLE tnoti_notisending
+    MODIFY acontent_en LONG;                                                       
+
+ALTER TABLE tnoti_notisending
+    MODIFY acontent_en CLOB;
+
+UPDATE tnoti_notisending
+   SET acontent_en = tempdetails;
+
+ALTER TABLE tnoti_notisending
+    DROP COLUMN tempdetails;
 ```
 ```sql
 
