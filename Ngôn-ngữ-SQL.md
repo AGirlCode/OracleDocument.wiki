@@ -32,6 +32,17 @@ SELECT u.USERNAME, u.LOCATION.HNO, u.LOCATION.STREET, u.LOCATION.CITY FROM useri
 ## Create Nested Table
 
 
+## Sequence
+```sql
+CREATE SEQUENCE schema_name.sequence_name
+[INCREMENT BY interval]
+[START WITH first_number]
+[MAXVALUE max_value | NOMAXVALUE]
+[MINVALUE min_value | NOMINVALUE]
+[CYCLE | NOCYCLE]
+[CACHE cache_size | NOCACHE]
+[ORDER | NOORDER];
+```
 Link tham khảo: 
 
 1. [User-Defined Datatypes Object Type Part-1 | by Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=raFeO58E9eg)
