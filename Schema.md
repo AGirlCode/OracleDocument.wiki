@@ -53,3 +53,8 @@ grant create tablespace to phucvmtest with admin option
 ```sql
  select * from session_privs
 ```
+
+- B6: Gán quyền thực thi sp cho schema khác
+```sql
+grant execute on  spnoti_notisending_insert to rpt 
+```
