@@ -19,11 +19,11 @@ Number (-7, 2): Ko hợp lệ
 ```
 - **Date**: chứa dữ liệu ngày và thời gian. Mặc dù kiểu ngày và thời gian có thể chứa trong kiểu **char** và **number**
 
-* Kiểu **Date** lưu được Thế kỷ, năm, tháng, ngày, giờ, phút và giây.
-* Ko gán được kiểu date trực tiếp, mà phải thông qua hàm **TO_DATE**
-* Gán 1 gía trị kiểu ngày mà ko chỉ thời gian => mặc định là 12h đêm
-* Gán giá trị kiểu ngày mà ko chỉ ra ngày => mặc định là ngày đầu tiên của tháng
-* **Sysdate** là ngày và thời gian hệ thống
+  * Kiểu **Date** lưu được Thế kỷ, năm, tháng, ngày, giờ, phút và giây.
+  * Ko gán được kiểu date trực tiếp, mà phải thông qua hàm **TO_DATE**
+  * Gán 1 gía trị kiểu ngày mà ko chỉ thời gian => mặc định là 12h đêm
+  * Gán giá trị kiểu ngày mà ko chỉ ra ngày => mặc định là ngày đầu tiên của tháng
+  * **Sysdate** là ngày và thời gian hệ thống
 ```sql
 SYSDATE + 1 = ngày hôm sau
 SYSDATE -7 = cách đây 1 tuần
