@@ -36,20 +36,30 @@ ALTER TABLE tnoti_notisending
     DROP COLUMN tempdetails;
 ```
 ```sql
+select to_char(1210.323, '9,999.00') from dual ;
 
-```
-```sql
+select to_char (123456.123, '$9,999.00') from dual;
 
-```
-```sql
+select to_char(sysdate, 'day, dd/MM/yyyy') from dual; --wednesday, 20/05/2020
 
-```
-```sql
+select to_char(sysdate, 'dy, dd/MM/yyyy') from dual; -- wed, 20/05/2020
 
-```
-```sql
+--
+select extract (day from sysdate) from dual ;
 
-```
-```sql
+--
+select to_date(sysdate, 'dd/MM/yyyy') -1 from dual ;
 
+select add_months(sysdate, 1) from dual ; -- cong thang
+
+select months_between (sysdate, sysdate -1) from dual ;
+
+-- 
+select instr('abcdef', 'bc') from dual; -- Vi tri cua 'bc' trong chuoi: 2
+
+select substr ('abcdef', 3,4) from dual; -- lay 4 ky tu ke tu vi tri thu 3
+
+select ltrim ('aaaaabccdabcdef word', 'ab') from dual; -- Lay chuoi ke tu sau chuoi 'ab': ccdabcdef word
+
+select round (1231231.42356, 2) from dual ; -- Ham lam tron den n chu so sau dau thap phan
 ```
