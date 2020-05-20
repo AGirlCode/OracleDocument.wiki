@@ -44,7 +44,7 @@ FETCH cursor_name INTO biến1, biến2, ... biến n;
 CLOSE cursor_name;
 ```
 - 4 thuộc tính cơ bản ```sql %NOTFOUND, %FOUND, %ROWCOUNT, %ISOPEN ```
-  * ```sql %NOTFOUND```: mang giá trị TRUE khi đã fetch đến dòng cuối cùng của con trỏ. Và bằng FALSE khi lệnh FETCH trả về ít nhất 1 dòng hoặc chưa FETCH đến dòng cuối cùng.
+  * ```sql %NOTFOUND (ngược lại %NOTFOUND)```: mang giá trị TRUE khi đã fetch đến dòng cuối cùng của con trỏ. Và bằng FALSE khi lệnh FETCH trả về ít nhất 1 dòng hoặc chưa FETCH đến dòng cuối cùng.
 ```sql
 OPEN cur_first;
 LOOP 
@@ -52,11 +52,20 @@ LOOP
     EXIT WHEN cur_first%NOTFOUND;
 END LOOP;
 ```
-
-
-  * ```sql %FOUND```: 
-  * ```sql %ROWCOUNT```: 
+  * ```sql %FOUND```: ngược lại của NOTFOUND
+  * ```sql %ROWCOUNT```: đi kèm lệnh FETCH
+```sql
+    IF cur_first%ROWCOUNT = 1000 then exit;
+    END IF;
+```
   * ```sql %ISOPEN ```: 
 
+- Duyệt con trỏ tường minh dùng ```sql FOR... LOOP```
+```sql
+FOR ten_bien in cur_first LOOP
+-- các câu lệnh
+
+END LOOP;
+```
 
 
