@@ -33,5 +33,23 @@ CURSOR name_cursor is select ... from...
 
 ```
 - Các bước khai báo và sử dụng
+```sql
+-- Mở con trỏ
+OPEN cursor_name;
 
+-- Gọi 1 dòng trong tập dữ liệu của con trỏ. Hoặc lặp để gọi tất cả các dòng của con trỏ
+FETCH cursor_name INTO biến1, biến2, ... biến n;
+
+-- Đóng con trỏ, giải phóng khỏi bộ nhớ
+CLOSE cursor_name;
+```
 - 4 thuộc tính cơ bản ```sql %NOTFOUND, %FOUND, %ROWCOUNT, %ISOPEN ```
+  * ```sql %NOTFOUND```: 
+
+
+  * ```sql %FOUND```: 
+  * ```sql %ROWCOUNT```: 
+  * ```sql %ISOPEN ```: 
+
+
+
