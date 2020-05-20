@@ -22,3 +22,16 @@ begin
 end;
 ```
 ## Con trỏ tường minh
+Là con trỏ được đặt tên bởi người sử dụng. 
+
+```sql 
+-- trong đó SELECT phải chỉ ra cụ thể là lấy column nào
+-- phần khai báo này phải được đặt trong vùng khai báo biến (Trước Begin của khối)
+-- Trong ngôn ngữ thủ tục PL/SQL, để xử lý dữ liệu lưu trong csdl, đầu tiên dữ liệu cần dc ghi vào các biến. 
+-- Giá trị trong biến có thể được thao tác. Dữ liệu của các bảng ko thể tham khảo trực tiếp
+CURSOR name_cursor is select ... from... 
+
+```
+- Các bước khai báo và sử dụng
+
+- 4 thuộc tính cơ bản ```sql %NOTFOUND, %FOUND, %ROWCOUNT, %ISOPEN ```
