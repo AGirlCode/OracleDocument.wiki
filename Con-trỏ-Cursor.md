@@ -10,4 +10,14 @@ Trước khi thi hành các câu SQL thì các con trỏ tiềm ẩn ở trạng
 - ```sql SQL%ROWCOUNT ```: trả về số dòng dữ liệu mà câu lệnh SQL tìm thấy.
 - ```sql SQL%ISOPEN```: trả về TRUE nếu con trỏ đang ở trạng thái mở.
 
+```sql
+begin 
+    select * from tnoti_notisending where aclientcode = '058C031289';
+    if sql%notfound then 
+        dbms_output.put_line('not found');  
+    elsif sql%found then
+        delete tnoti_notisending where aclientcode = '058C031289';
+    end if;
+end;
+```
 ## Con trỏ tường minh
