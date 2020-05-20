@@ -1,4 +1,3 @@
-## Các câu truy vấn string/ Number/ datetime
 - Max/min/avg/sum: lấy GTLN/ GTNN/ Trung bình/ tổng của 1 cột của bảng: 
 ```sql
 select max(column_name) from table_name;
