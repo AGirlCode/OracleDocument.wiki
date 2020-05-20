@@ -52,13 +52,13 @@ LOOP
     EXIT WHEN cur_first%NOTFOUND;
 END LOOP;
 ```
-  * ```sql %FOUND```: ngược lại của NOTFOUND
-  * ```sql %ROWCOUNT```: đi kèm lệnh FETCH
+   * ```sql %FOUND```: ngược lại của NOTFOUND
+   * ```sql %ROWCOUNT```: đi kèm lệnh FETCH
 ```sql
     IF cur_first%ROWCOUNT = 1000 then exit;
     END IF;
 ```
-  * ```sql %ISOPEN ```: 
+   * ```sql %ISOPEN ```: 
 
 - Duyệt con trỏ tường minh dùng ```sql FOR... LOOP```
 ```sql
