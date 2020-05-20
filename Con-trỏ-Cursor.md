@@ -11,6 +11,7 @@ Trước khi thi hành các câu SQL thì các con trỏ tiềm ẩn ở trạng
 - ```sql SQL%ISOPEN```: trả về TRUE nếu con trỏ đang ở trạng thái mở.
 
 ```sql
+-- ví dụ: 
 begin 
     select * from tnoti_notisending where aclientcode = '058C031289';
     if sql%notfound then 
