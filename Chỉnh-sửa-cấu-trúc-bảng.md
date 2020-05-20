@@ -1,17 +1,39 @@
-## Create table
-
-- Đổi tên bảng: 
+## Cú pháp chung
 ```sql
-rename employee to emp
+ALTER TABLE table_name
+ADD/MODIFY/DROP
+options [ENABLE/DISABLE clause] 
 ```
+**Chú ý**: 
+- Khi dùng MODIFY ko thể chuyển tính chất của 1 column NULL thành NOT NULL 
+- Ko thể dùng MODIFY để định nghĩa các CONSTRAINT trừ ràng buộc NULL/NOT NULL. Muốn sửa CONSTRAINT cần xoá chúng sau đó add thêm vào.
+- Ko thể thêm 1 cột NOT NULL nếu bảng đã có dữ liệu. Phải thêm cột NULL vào => điền đầy đủ số liệu => Chuyển thành NOT NULL.
+- Ko thể chuyển đổi kiểu dữ liệu nếu cột đã có data
 
+## CREATE table
+
+
+## INSERT table
+
+## ALTER table 
+- Đổi tên bảng: ```sql rename table_name_old TO table_name_new ```
+
+## DELETE table
+- Drop Table: 
 ```sql
+-- Xoá tất cả dữ liệu
+-- View và sysnonym liên quan vẫn còn nhưng ko có giá trị
+-- Các giao dịch chưa giải quyết xong sẽ dc commit
+-- Chỉ người tạo bảng hoặc DBA mới có thể xoá TABLE.
 
+DROP TABLE table_name
 ```
-
+- Xoá dữ liệu của bảng: ```sql TRUNCATE table table_name ```
+## Comment table: 
 ```sql
-
-```
+Comment on table table_name IS 'Thông tin bảng';
+Comment on column table_name.column_name IS 'Thông tin column';
+``` 
 
 
 ## Create DataType
