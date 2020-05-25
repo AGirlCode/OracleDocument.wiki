@@ -1,0 +1,1 @@
+> Quản trị CSDL là công việc bảo trì và vận hành Oracle Server để nó có thể tiếp nhận và xử lý được tất cả các yêu cầu request từ phía Client. Để làm được điều này quản trị viên CSDL cần phải hiểu được kiến trúc của hệ quản trị CSDL mà mình sử dụng.
