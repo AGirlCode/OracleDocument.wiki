@@ -1,6 +1,6 @@
 - Phần mềm cần thiết: SQL NAVIGATOR BẢN 6 VÀ BẢN 7.
 
-B1: -  Giải nén 2 file database vào cùng 1 thư mục 
+- B1: Giải nén 2 file database vào cùng 1 thư mục 
 Tìm và chạy file .exe với quyền admin
 db name là orcl. Mặc định username là system. Pass (do mình nhập): abcd12345678
 - B2: Giải nén và chạy client
