@@ -27,4 +27,5 @@ HKEY_LOCAL_MACHINE / SYSTEM / CurrentControlSet / Services /.  Tìm kiếm các 
   - 4. Khởi động lại máy.  
   - 5. Xóa thư mục ORACLE_BASE.  (i.e C:\ Oracle)
   - 6. Xóa thư mục C: \ Program Files \ Oracle 
-  - 7. Làm trống thư mục tạm thời.  8. Làm trống thùng rác.
+  - 7. Làm trống thư mục tạm thời.  
+  - 8. Làm trống thùng rác.
