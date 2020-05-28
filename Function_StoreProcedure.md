@@ -41,6 +41,17 @@ BEGIN
 p_out := null;
 END;
 ```
+
+Xoá 1 store procedure
+```sql 
+drop procedure sp_name
+```
+
+Đổi tên 1 sp
+```sql
+
+```
+
 ### Một số ví dụ thường gặp
 ```sql
 -- Sử dụng phân trang trong lấy dữ liệu
