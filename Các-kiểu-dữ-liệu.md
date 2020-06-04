@@ -45,6 +45,8 @@ values ('HOADT', address('52', 'LLQ', 'HA NOI'))
 -- B4: Lay du lieu ra
 SELECT u.USERNAME, u.LOCATION.HNO, u.LOCATION.STREET, u.LOCATION.CITY FROM userinfo U
 
+-- Tạo type table 
+CREATE OR REPLACE TYPE type_tnoti_number_array IS TABLE OF NUMBER;
 ```
 ### Create Nested Table
 
