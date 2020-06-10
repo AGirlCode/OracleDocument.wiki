@@ -28,7 +28,11 @@ options [ENABLE/DISABLE clause]
 
 DROP TABLE table_name
 ```
-- Xoá dữ liệu của bảng: ```sql TRUNCATE table table_name ```
+- Xoá dữ liệu của bảng: ```sql TRUNCATE table table_name 
+
+    execute immediate 'truncate  table noti.tmp_tnoti_notisent';
+
+```
 ## Comment table: 
 ```sql
 Comment on table table_name IS 'Thông tin bảng';
