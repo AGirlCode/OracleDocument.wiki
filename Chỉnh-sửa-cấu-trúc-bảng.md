@@ -75,6 +75,14 @@ CREATE SEQUENCE id_seq
     CYCLE
     CACHE 2;
 ```
+## INDEX
+```SQL
+-- Tạo index
+CREATE INDEX index_name 
+ON table_name(column1[,column2,...])
+-- Chuyển tablespace cho index
+ALTER INDEX tnoti_SETTING_PK REBUILD TABLESPACE idxtbs;
+```
 Link tham khảo: 
 
 1. [User-Defined Datatypes Object Type Part-1 | by Mr.Vaman Deshmukh](https://www.youtube.com/watch?v=raFeO58E9eg)
