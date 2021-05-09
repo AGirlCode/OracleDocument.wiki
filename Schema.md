@@ -6,6 +6,15 @@
 ```sql
 ALTER USER PHUCVMTEST quota 100M on users;
 ```
+
+ - Gán role: 
+
+```sql
+GRANT UNLIMITED TABLESPACE TO trading;
+
+GRANT CONNECT, RESOURCE, DBA TO trading;
+
+```
  - B4: Gán quyền cho user
 ```sql
 grant create procedure to noti with admin option;
